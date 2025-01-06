@@ -1,1 +1,1 @@
-![](wiki/architecture/42pong_web_service_architecture.png)
+![](architecture/42pong_web_service_architecture.png)
