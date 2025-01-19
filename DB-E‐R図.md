@@ -9,6 +9,7 @@ Player ||--||Tournament : "トーナメント優勝者はプレイヤー1人"
     string password
     bool otp_enabled
     string email
+    string default_language
   }
   GameSetting {
     string ball_velocity
